@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Booking Management System</h1>
+    <form id="bookingForm">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="John Doe" required>
+
+      <label for="service">Service</label>
+      <select id="service" required>
+        <option value="">Select a service</option>
+        <option value="Flight">Flight</option>
+        <option value="Haircut">Haircut</option>
+        <option value="Massage">Massage</option>
+      </select>
+
+      <label for="date">Date</label>
+      <input type="date" id="date" required>
+
+      <label for="time">Time</label>
+      <input type="time" id="time" required>
+
+      <button type="submit">Book Appointment</button>
+    </form>
+
+    <div class="booking-list" id="bookingList">
+      <h2>Upcoming Appointments</h2>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
